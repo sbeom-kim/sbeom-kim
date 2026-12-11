@@ -25,8 +25,8 @@
 ### GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=본인아이디&show_icons=true&hide_border=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=본인아이디&layout=compact&hide_border=true" height="150" />
+  <img src="https://github-stats-extended.vercel.app/api?username=sbeom-kim&show_icons=true&hide_border=true" height="150" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=sbeom-kim&layout=compact&hide_border=true" height="150" />
 </p>
 
 ---
