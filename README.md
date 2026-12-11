@@ -1,6 +1,6 @@
 ### 김성범 · Seongbeom Kim
 
-CS undergraduate in Incheon, South Korea. Backend-focused — I care about data models, access rules, and services that keep working after the demo.
+CS undergraduate
 
 ---
 
