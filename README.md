@@ -4,12 +4,6 @@ CS undergraduate
 
 ---
 
-### Projects
-
-**[가치아케이드 (Gachi Arcade)](https://gachiarcade.kro.kr)** — Real-time multiplayer web arcade that runs in the browser with no install. WebRTC (PeerJS) for peer-to-peer matches, Firebase Realtime Database for lobbies, Supabase for accounts and records. ([source](https://github.com/sbeom-kim/gachi-acade))
-
----
-
 ### Tech
 
 | | |
